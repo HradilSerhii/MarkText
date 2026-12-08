@@ -16,7 +16,8 @@
     &nbsp;·&nbsp; <a href="docs/readme/README.ja.md">日本語</a>
     &nbsp;·&nbsp; <a href="docs/readme/README.ko.md">한국어</a>
     &nbsp;·&nbsp; <a href="docs/readme/README.pt.md">Português</a>
-    &nbsp;·&nbsp; <a href="docs/readme/README.tr.md">Türkçe</a>
+    &nbsp;·&nbsp; <a href="docs/readme/README.ru.md">Русский</a>
+  
   </sub>
 </p>
 
