@@ -1,6 +1,6 @@
 import type { I18nKey } from './en'
 
-export const de = {
+export const de: Record<I18nKey | 'settings.language.russian', string> = {
   'app.name': 'MarkText',
 
   'home.documents.aria': 'Zuletzt verwendete Dokumente',
