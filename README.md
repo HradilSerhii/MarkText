@@ -149,8 +149,8 @@ desktop, in an interface built for one hand.
 
 <br>
 
-- **Ten languages,** chosen automatically from your system: English, German,
-  Spanish, French, Japanese, Korean, Portuguese, Turkish, and Simplified and
+- **Eleven languages,** chosen automatically from your system: English, German,
+  Spanish, French, Japanese, Korean, Portuguese, Turkish,Russian, and Simplified and
   Traditional Chinese.
 
 </td>
