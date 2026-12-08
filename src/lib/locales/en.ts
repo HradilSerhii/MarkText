@@ -1,4 +1,4 @@
-export const en = {
+export const en: Record<I18nKey | 'settings.language.russian', string> = {
   'app.name': 'MarkText',
 
   'home.documents.aria': 'Recent documents',
