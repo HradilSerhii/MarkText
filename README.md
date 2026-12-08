@@ -7,7 +7,7 @@
 <p align="center">
   <sub>
     🌐&nbsp;
-    <b>Русский</b>
+    <b>English</b>
     &nbsp;·&nbsp; <a href="docs/readme/README.zh-CN.md">简体中文</a>
     &nbsp;·&nbsp; <a href="docs/readme/README.zh-TW.md">繁體中文</a>
     &nbsp;·&nbsp; <a href="docs/readme/README.de.md">Deutsch</a>
