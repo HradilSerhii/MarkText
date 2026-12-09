@@ -324,6 +324,7 @@ export const es = {
   'settings.language.korean': '한국어',
   'settings.language.portuguese': 'Português',
   'settings.language.turkish': 'Türkçe',
+  'settings.language.russian': 'Русский',
 
   'settings.appearance.themeMode': 'Modo',
   'settings.appearance.customTheme': 'Tema',

@@ -325,6 +325,7 @@ export const de: Record<I18nKey | 'settings.language.russian', string> = {
   'settings.language.korean': '한국어',
   'settings.language.portuguese': 'Português',
   'settings.language.turkish': 'Türkçe',
+  'settings.language.russian': 'Русский',
 
   'settings.appearance.themeMode': 'Modus',
   'settings.appearance.customTheme': 'Design',

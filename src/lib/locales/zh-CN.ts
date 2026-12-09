@@ -317,6 +317,7 @@ export const zhCN = {
   'settings.language.korean': '한국어',
   'settings.language.portuguese': 'Português',
   'settings.language.turkish': 'Türkçe',
+  'settings.language.russian': 'Русский',
 
   'settings.appearance.themeMode': '模式',
   'settings.appearance.customTheme': '主题',
